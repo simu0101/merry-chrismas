@@ -332,7 +332,7 @@ SC.letter={groups:[],glows:[{x:50,y:128,r:46,c:'rgba(255,45,74,.2)'}],
     fl.gx=64;fl.gy=134;fl.rot=1.9;SC.letter.flag=fl;gs.push(fl)}};
 $('#sendSanta').onclick=async()=>{
   const v=$('#wish').value.trim();if(!v){toast('Write your wish first');return}
-   const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzsCgCAgVtiBp4bralqxADBUk3NufzJfyu3zbYdJQazZqCxHZWBQ5yXvxiektvdPR_N/exec";
+   const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz6FtEx1QWg9p29XR_Zd8GW6tfvf6-k9JXx6SfYFz_qhRMLTr4EeDjLlNGTqbvA3A5y/exec";
 
 fetch(GOOGLE_SCRIPT_URL, {
   method: "POST",
