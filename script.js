@@ -332,15 +332,7 @@ SC.letter={groups:[],glows:[{x:50,y:128,r:46,c:'rgba(255,45,74,.2)'}],
     fl.gx=64;fl.gy=134;fl.rot=1.9;SC.letter.flag=fl;gs.push(fl)}};
 $('#sendSanta').onclick=async()=>{
   const v=$('#wish').value.trim();if(!v){toast('Write your wish first');return}
-   const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz6FtEx1QWg9p29XR_Zd8GW6tfvf6-k9JXx6SfYFz_qhRMLTr4EeDjLlNGTqbvA3A5y/exec";
-
-fetch(GOOGLE_SCRIPT_URL, {
-  method: "POST",
-  mode: "no-cors",
-  body: new URLSearchParams({
-    wish: v
-  })
-}).catch(error => console.error("Wish submission failed:", error));
+   
   $('#wish').blur();$('#wish').readOnly=true;$('#sendSanta').disabled=true;
   const r=$('.paper').getBoundingClientRect(),n=LOW?160:260;
   for(let i=0;i<n;i++){const x=(r.left+rnd()*r.width-SX)/K,y=(r.top+rnd()*r.height-SY)/K;
