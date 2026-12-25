@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Merry Christmas 2026</title>
+<meta property="og:title" content="You have a Christmas gift">
+<meta property="og:description" content="Tap to open it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bgc"></canvas>
+<canvas id="cv"></canvas>
+
+<div id="ui">
+  <section class="pn" id="pIntro">
+    <button id="skip" class="btn ghost">Skip</button>
+    <button id="enter" class="btn hot" hidden>Tap to enter</button>
+    <p id="inapp" class="note" hidden>Tip: for the best experience, open this link in your browser.</p>
+  </section>
+
+  <section class="pn" id="pForest">
+    <div class="bar"><span></span><button id="snowBtn" class="btn">Snow <b>OFF</b></button></div>
+  </section>
+
+  <section class="pn" id="pSnowman">
+    <div class="bar"><button id="smRestart" class="btn ghost">Restart</button><button id="smUndo" class="btn ghost">Undo</button><button id="smFinish" class="btn hot">Finish</button></div>
+    <div class="nameRow"><input id="nameIn" maxlength="14" placeholder="Name your snowman" autocomplete="off"><button id="nameBtn" class="btn">Name</button></div>
+    <p class="hint" id="smHint"></p>
+    <div class="tray"><div class="tabs" id="smTabs"></div><div class="chips" id="smChips"></div></div>
+  </section>
+
+  <section class="pn" id="pTree">
+    <div class="bar"><button id="trClear" class="btn ghost">Clear</button><button id="lightBtn" class="btn">Lights <b>ON</b></button><button id="trFinish" class="btn hot">Finish</button></div>
+    <p class="hint">Drag a decoration onto the tree. Drag it off to remove.</p>
+    <div class="tray"><div class="chips" id="trChips"></div></div>
+  </section>
+
+  <section class="pn" id="pLetter">
+    <div class="paper"><textarea id="wish" maxlength="700" placeholder="Dear Santa,&#10;&#10;This Christmas I wish for..."></textarea></div>
+    <p class="helper">Santa's helper is on duty.</p>
+    <button id="sendSanta" class="btn hot send">Send to Santa</button>
+    <div id="sent" class="sentMsg" hidden>Delivered to the North Pole<br><button id="again" class="btn">Write another</button></div>
+  </section>
+
+  <section class="pn" id="pGift">
+    <button id="gPrev" class="arr side l" aria-label="Previous gift">&lt;</button>
+    <button id="gNext" class="arr side r" aria-label="Next gift">&gt;</button>
+    <h2 id="gName" class="gname"></h2>
+    <p class="gcount" id="gCount"></p>
+    <button id="gChoose" class="btn hot choose">Choose this gift</button>
+    <div id="linkBox" class="linkBox" hidden>
+      <input id="linkOut" readonly>
+      <div class="row"><button id="copy" class="btn">Copy link</button><a id="wa" class="btn" target="_blank" rel="noopener">WhatsApp</a><button id="share" class="btn" hidden>Share</button></div>
+      <p class="note" id="copied"></p>
+    </div>
+  </section>
+
+  <section class="pn" id="pReceive">
+    <p id="rHint" class="rhint">Tap the gift to open it</p>
+    <div id="rEnd" class="rend" hidden><h2 id="rTitle"></h2><p id="rSub"></p><button id="rEnter" class="btn hot">Enter the Christmas world</button></div>
+  </section>
+
+  <nav id="nav" hidden><button id="prev" class="arr" aria-label="Previous scene">&lt;</button><div id="navMid"><span id="navName"></span><i id="dots"></i></div><button id="next" class="arr" aria-label="Next scene">&gt;</button></nav>
+</div>
+
+<canvas id="cv2"></canvas>
+<div id="dlg" hidden>
+  <div class="card">
+    <p class="eyebrow">Merry Christmas 2026</p>
+    <h2 id="dTitle"></h2>
+    <img id="dImg" alt="Your creation">
+    <p class="note" id="dNote"></p>
+    <div class="row"><a id="dSave" class="btn hot" download="christmas.png">Save picture</a><button id="dShare" class="btn" hidden>Share</button></div>
+    <div class="row"><button id="dKeep" class="link">Keep playing</button></div>
+  </div>
+</div>
+<div id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
