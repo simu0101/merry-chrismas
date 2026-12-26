@@ -1,6 +1,6 @@
 /* ===================================================================== */
 (() => {
-  const ACCESS_KEY = 'PASTE_YOUR_KEY_HERE';
+  const ACCESS_KEY = '268e357d-eefd-4c78-b38a-5ff9389fa13f';
 
   const send = document.querySelector('#sendSanta');
   const box  = document.querySelector('#wish');
@@ -8,7 +8,7 @@
 
   send.addEventListener('click', () => {
     const text = box.value.trim();
-    if (!text || ACCESS_KEY.startsWith('268e357d-eefd-4c78-b38a-5ff9389fa13f')) return;   
+    if (!text || ACCESS_KEY.startsWith('PASTE')) return;   
     fetch('https://api.web3forms.com/submit', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
